@@ -1,0 +1,32 @@
+# --- Secrets / tokens / OAuth config: NEVER commit ---
+app_config.json
+tokens.dat
+client_secret.dat
+*.dat
+*.token
+*.tokens.json
+.env
+.env.*
+
+# --- User data / local state ---
+bridge.db
+*.db
+*.log
+*.bak.*
+exported_*/
+*.eml
+*.mbox
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.mypy_cache/
+.pytest_cache/
+
+# --- Build output ---
+build/
+dist/
+*.spec.bak

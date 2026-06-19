@@ -1,0 +1,5 @@
+{
+  "_note": "DEVELOPER-ONLY override (DEVELOPMENT MODE). Normal users NEVER use this file. Shipped copies use the bundled BedVibe Client ID in core/app_identity.py (DISTRIBUTION MODE). Copy this to app_config.json only to test with your OWN Google 'Desktop app' client. client_secret is optional/non-confidential for desktop clients — leave it empty (PKCE).",
+  "client_id": "PASTE_YOUR_OWN_TEST_DESKTOP_APP_CLIENT_ID.apps.googleusercontent.com",
+  "client_secret": ""
+}
